@@ -1,0 +1,116 @@
+[
+{
+    "model": "polls.question",
+    "pk": 1,
+    "fields": {
+        "question_text": "What is your favorite programming language for web backends?",
+        "pub_date": "2026-12-17T14:07:42.417Z"
+    }
+},
+{
+    "model": "polls.question",
+    "pk": 2,
+    "fields": {
+        "question_text": "Which relational database do you prefer for production?",
+        "pub_date": "2026-12-15T17:07:42.417Z"
+    }
+},
+{
+    "model": "polls.question",
+    "pk": 3,
+    "fields": {
+        "question_text": "What is the most helpful Django built-in feature?",
+        "pub_date": "2026-12-12T17:07:42.417Z"
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 1,
+    "fields": {
+        "question": 1,
+        "choice_text": "Python (Django)",
+        "votes": 14
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 2,
+    "fields": {
+        "question": 1,
+        "choice_text": "TypeScript (Node.js)",
+        "votes": 9
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 3,
+    "fields": {
+        "question": 1,
+        "choice_text": "Go",
+        "votes": 6
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 4,
+    "fields": {
+        "question": 1,
+        "choice_text": "Java (Spring Boot)",
+        "votes": 4
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 5,
+    "fields": {
+        "question": 2,
+        "choice_text": "MySQL / MariaDB",
+        "votes": 11
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 6,
+    "fields": {
+        "question": 2,
+        "choice_text": "PostgreSQL",
+        "votes": 15
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 7,
+    "fields": {
+        "question": 2,
+        "choice_text": "SQLite",
+        "votes": 5
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 8,
+    "fields": {
+        "question": 3,
+        "choice_text": "Django ORM & Migrations",
+        "votes": 12
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 9,
+    "fields": {
+        "question": 3,
+        "choice_text": "Customized Admin Interface",
+        "votes": 10
+    }
+},
+{
+    "model": "polls.choice",
+    "pk": 10,
+    "fields": {
+        "question": 3,
+        "choice_text": "Built-in Automated Test Client",
+        "votes": 8
+    }
+}
+]

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment & local configuration
+.env
+.env.*
+local_settings.py
+
+# Django / SQLite local artifacts
+db.sqlite3
+db.sqlite3-journal
+*.log
+staticfiles/
+media/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
